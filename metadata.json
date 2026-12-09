@@ -1,0 +1,6 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "Lost something? Let's find it together! A campus lost and found portal designed for Indian colleges and universities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

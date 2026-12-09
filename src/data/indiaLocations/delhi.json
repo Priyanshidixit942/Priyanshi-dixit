@@ -1,0 +1,22 @@
+[
+  { "state": "Delhi", "district": "Central Delhi", "city": "Daryaganj", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "Central Delhi", "city": "Karol Bagh", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "East Delhi", "city": "Preet Vihar", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "East Delhi", "city": "Mayur Vihar", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "New Delhi", "city": "New Delhi", "type": "Municipal Council" },
+  { "state": "Delhi", "district": "New Delhi", "city": "Delhi Cantonment", "type": "Cantonment Board" },
+  { "state": "Delhi", "district": "North Delhi", "city": "Civil Lines", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "North Delhi", "city": "Narela", "type": "Census Town" },
+  { "state": "Delhi", "district": "North East Delhi", "city": "Shahdara", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "North West Delhi", "city": "Rohini", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "North West Delhi", "city": "Bawana", "type": "Census Town" },
+  { "state": "Delhi", "district": "Shahdara", "city": "Vivek Vihar", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South Delhi", "city": "Hauz Khas", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South Delhi", "city": "Saket", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South East Delhi", "city": "Kalkaji", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South East Delhi", "city": "Okhla", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South West Delhi", "city": "Dwarka", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "South West Delhi", "city": "Najafgarh", "type": "Census Town" },
+  { "state": "Delhi", "district": "West Delhi", "city": "Rajouri Garden", "type": "Municipal Corporation" },
+  { "state": "Delhi", "district": "West Delhi", "city": "Janakpuri", "type": "Municipal Corporation" }
+]

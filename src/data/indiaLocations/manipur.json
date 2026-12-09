@@ -1,0 +1,22 @@
+[
+  { "state": "Manipur", "district": "Bishnupur", "city": "Bishnupur", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Bishnupur", "city": "Moirang", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Bishnupur", "city": "Nambol", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Chandel", "city": "Chandel", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Churachandpur", "city": "Churachandpur", "type": "Town" },
+  { "state": "Manipur", "district": "Imphal East", "city": "Porompat", "type": "Census Town" },
+  { "state": "Manipur", "district": "Imphal West", "city": "Imphal", "type": "Municipal Corporation" },
+  { "state": "Manipur", "district": "Imphal West", "city": "Lamsang", "type": "Nagar Panchayat" },
+  { "state": "Manipur", "district": "Jiribam", "city": "Jiribam", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Kakching", "city": "Kakching", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Kamjong", "city": "Kamjong", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Kangpokpi", "city": "Kangpokpi", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Noney", "city": "Noney", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Pherzawl", "city": "Pherzawl", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Senapati", "city": "Senapati", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Tamenglong", "city": "Tamenglong", "type": "District Headquarters" },
+  { "state": "Manipur", "district": "Tengnoupal", "city": "Moreh", "type": "Small Town Committee" },
+  { "state": "Manipur", "district": "Thoubal", "city": "Thoubal", "type": "Municipal Council" },
+  { "state": "Manipur", "district": "Thoubal", "city": "Lilong", "type": "Nagar Panchayat" },
+  { "state": "Manipur", "district": "Ukhrul", "city": "Ukhrul", "type": "District Headquarters" }
+]

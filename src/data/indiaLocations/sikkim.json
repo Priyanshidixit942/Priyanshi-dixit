@@ -1,0 +1,11 @@
+[
+  { "state": "Sikkim", "district": "Gangtok", "city": "Gangtok", "type": "Municipal Corporation" },
+  { "state": "Sikkim", "district": "Gangtok", "city": "Rangpo", "type": "Nagar Panchayat" },
+  { "state": "Sikkim", "district": "Gangtok", "city": "Singtam", "type": "Nagar Panchayat" },
+  { "state": "Sikkim", "district": "Gyalshing", "city": "Gyalshing", "type": "Nagar Panchayat" },
+  { "state": "Sikkim", "district": "Mangan", "city": "Mangan", "type": "Nagar Panchayat" },
+  { "state": "Sikkim", "district": "Namchi", "city": "Namchi", "type": "Municipal Council" },
+  { "state": "Sikkim", "district": "Namchi", "city": "Jorethang", "type": "Nagar Panchayat" },
+  { "state": "Sikkim", "district": "Pakyong", "city": "Pakyong", "type": "District Headquarters" },
+  { "state": "Sikkim", "district": "Soreng", "city": "Soreng", "type": "District Headquarters" }
+]

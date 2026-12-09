@@ -1,0 +1,18 @@
+[
+  { "state": "Meghalaya", "district": "East Garo Hills", "city": "Williamnagar", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "East Jaintia Hills", "city": "Khliehriat", "type": "District Headquarters" },
+  { "state": "Meghalaya", "district": "East Khasi Hills", "city": "Shillong", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "East Khasi Hills", "city": "Mawlai", "type": "Census Town" },
+  { "state": "Meghalaya", "district": "East Khasi Hills", "city": "Nongthymmai", "type": "Census Town" },
+  { "state": "Meghalaya", "district": "East Khasi Hills", "city": "Cherrapunji (Sohra)", "type": "Town" },
+  { "state": "Meghalaya", "district": "Eastern West Khasi Hills", "city": "Mairang", "type": "Town Committee" },
+  { "state": "Meghalaya", "district": "North Garo Hills", "city": "Resubelpara", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "Ri-Bhoi", "city": "Nongpoh", "type": "Town Committee" },
+  { "state": "Meghalaya", "district": "Ri-Bhoi", "city": "Umiam", "type": "Town" },
+  { "state": "Meghalaya", "district": "South Garo Hills", "city": "Baghmara", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "South West Garo Hills", "city": "Ampati", "type": "District Headquarters" },
+  { "state": "Meghalaya", "district": "South West Khasi Hills", "city": "Mawkyrwat", "type": "District Headquarters" },
+  { "state": "Meghalaya", "district": "West Garo Hills", "city": "Tura", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "West Jaintia Hills", "city": "Jowai", "type": "Municipal Board" },
+  { "state": "Meghalaya", "district": "West Khasi Hills", "city": "Nongstoin", "type": "Town Committee" }
+]

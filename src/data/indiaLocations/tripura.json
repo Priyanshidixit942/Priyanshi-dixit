@@ -1,0 +1,17 @@
+[
+  { "state": "Tripura", "district": "Dhalai", "city": "Ambassa", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "Dhalai", "city": "Kamalpur", "type": "Nagar Panchayat" },
+  { "state": "Tripura", "district": "Gomati", "city": "Udaipur", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "Gomati", "city": "Amarpur", "type": "Nagar Panchayat" },
+  { "state": "Tripura", "district": "Khowai", "city": "Khowai", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "Khowai", "city": "Teliamura", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "North Tripura", "city": "Dharmanagar", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "Sepahijala", "city": "Bishramganj", "type": "District Headquarters" },
+  { "state": "Tripura", "district": "Sepahijala", "city": "Sonamura", "type": "Nagar Panchayat" },
+  { "state": "Tripura", "district": "South Tripura", "city": "Belonia", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "South Tripura", "city": "Sabroom", "type": "Nagar Panchayat" },
+  { "state": "Tripura", "district": "Unakoti", "city": "Kailashahar", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "Unakoti", "city": "Kumarghat", "type": "Municipal Council" },
+  { "state": "Tripura", "district": "West Tripura", "city": "Agartala", "type": "Municipal Corporation" },
+  { "state": "Tripura", "district": "West Tripura", "city": "Jirania", "type": "Nagar Panchayat" }
+]

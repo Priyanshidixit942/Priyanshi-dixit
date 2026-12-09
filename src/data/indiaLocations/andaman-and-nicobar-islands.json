@@ -1,0 +1,10 @@
+[
+  { "state": "Andaman and Nicobar Islands", "district": "Nicobar", "city": "Car Nicobar", "type": "District Headquarters" },
+  { "state": "Andaman and Nicobar Islands", "district": "Nicobar", "city": "Campbell Bay", "type": "Town" },
+  { "state": "Andaman and Nicobar Islands", "district": "North and Middle Andaman", "city": "Mayabunder", "type": "District Headquarters" },
+  { "state": "Andaman and Nicobar Islands", "district": "North and Middle Andaman", "city": "Diglipur", "type": "Town" },
+  { "state": "Andaman and Nicobar Islands", "district": "North and Middle Andaman", "city": "Rangat", "type": "Town" },
+  { "state": "Andaman and Nicobar Islands", "district": "South Andaman", "city": "Sri Vijaya Puram (Port Blair)", "type": "Municipal Council" },
+  { "state": "Andaman and Nicobar Islands", "district": "South Andaman", "city": "Bambooflat", "type": "Census Town" },
+  { "state": "Andaman and Nicobar Islands", "district": "South Andaman", "city": "Garacharma", "type": "Census Town" }
+]

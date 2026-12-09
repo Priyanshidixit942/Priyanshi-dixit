@@ -1,0 +1,8 @@
+[
+  { "state": "Puducherry", "district": "Karaikal", "city": "Karaikal", "type": "Municipality" },
+  { "state": "Puducherry", "district": "Mahe", "city": "Mahe", "type": "Municipality" },
+  { "state": "Puducherry", "district": "Puducherry", "city": "Puducherry", "type": "Municipality" },
+  { "state": "Puducherry", "district": "Puducherry", "city": "Oulgaret", "type": "Municipality" },
+  { "state": "Puducherry", "district": "Puducherry", "city": "Kalapet", "type": "Town" },
+  { "state": "Puducherry", "district": "Yanam", "city": "Yanam", "type": "Municipality" }
+]

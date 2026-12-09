@@ -1,0 +1,15 @@
+[
+  { "state": "Mizoram", "district": "Aizawl", "city": "Aizawl", "type": "Municipal Corporation" },
+  { "state": "Mizoram", "district": "Aizawl", "city": "Sairang", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Champhai", "city": "Champhai", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Hnahthial", "city": "Hnahthial", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Khawzawl", "city": "Khawzawl", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Kolasib", "city": "Kolasib", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Kolasib", "city": "Vairengte", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Lawngtlai", "city": "Lawngtlai", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Lunglei", "city": "Lunglei", "type": "Municipal Council" },
+  { "state": "Mizoram", "district": "Mamit", "city": "Mamit", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Saitual", "city": "Saitual", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Serchhip", "city": "Serchhip", "type": "Census Town" },
+  { "state": "Mizoram", "district": "Siaha", "city": "Siaha", "type": "Census Town" }
+]

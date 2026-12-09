@@ -1,0 +1,20 @@
+[
+  { "state": "Goa", "district": "North Goa", "city": "Panaji", "type": "Municipal Corporation" },
+  { "state": "Goa", "district": "North Goa", "city": "Mapusa", "type": "Municipal Council" },
+  { "state": "Goa", "district": "North Goa", "city": "Bicholim", "type": "Municipal Council" },
+  { "state": "Goa", "district": "North Goa", "city": "Pernem", "type": "Municipal Council" },
+  { "state": "Goa", "district": "North Goa", "city": "Valpoi", "type": "Municipal Council" },
+  { "state": "Goa", "district": "North Goa", "city": "Ponda", "type": "Municipal Council" },
+  { "state": "Goa", "district": "North Goa", "city": "Calangute", "type": "Census Town" },
+  { "state": "Goa", "district": "North Goa", "city": "Porvorim", "type": "Census Town" },
+  { "state": "Goa", "district": "North Goa", "city": "Taleigao", "type": "Census Town" },
+  { "state": "Goa", "district": "South Goa", "city": "Margao", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Mormugao", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Vasco da Gama", "type": "Town" },
+  { "state": "Goa", "district": "South Goa", "city": "Curchorem-Cacora", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Cuncolim", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Quepem", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Sanguem", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Canacona", "type": "Municipal Council" },
+  { "state": "Goa", "district": "South Goa", "city": "Zuarinagar", "type": "Census Town" }
+]

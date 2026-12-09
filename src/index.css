@@ -1,0 +1,243 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --pastel-cream: #FFF9EF;
+  --pastel-lavender: #E9DDFB;
+  --pastel-mint: #DDF3E4;
+  --pastel-peach: #FFE3D5;
+  --pastel-pink: #F9E1EB;
+  --pastel-ink: #393444;
+  --pastel-muted: #6E677B;
+  --pastel-border: rgba(57, 52, 68, 0.1);
+}
+
+.dark {
+  --pastel-cream: #14121B;
+  --pastel-lavender: #2B2440;
+  --pastel-mint: #1B3227;
+  --pastel-peach: #3B2620;
+  --pastel-pink: #3A2230;
+  --pastel-ink: #F4EFE6;
+  --pastel-muted: #B6AFC2;
+  --pastel-border: rgba(244, 239, 230, 0.12);
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--pastel-cream);
+    color: var(--pastel-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pastel-hero-gradient {
+  background: linear-gradient(135deg, #FFF9EF 0%, #F9E1EB 35%, #E9DDFB 70%, #DDF3E4 100%);
+}
+
+.dark .pastel-hero-gradient {
+  background: linear-gradient(135deg, #1E1B28 0%, #2C2030 38%, #27213B 72%, #192B23 100%);
+}
+
+.authority-hero-gradient {
+  background: linear-gradient(135deg, #DDF3E4 0%, #FFF9EF 55%, #E9DDFB 100%);
+}
+
+.dark .authority-hero-gradient {
+  background: linear-gradient(135deg, #172B22 0%, #1D1B26 55%, #262138 100%);
+}
+
+.pastel-soft-shadow {
+  box-shadow: 0 10px 30px -12px rgba(57, 52, 68, 0.1), 0 2px 8px -2px rgba(57, 52, 68, 0.05);
+}
+
+.dark .pastel-soft-shadow {
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.45), 0 2px 8px -2px rgba(0, 0, 0, 0.3);
+}
+
+.pastel-card-hover {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pastel-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px -12px rgba(57, 52, 68, 0.14), 0 4px 10px -2px rgba(57, 52, 68, 0.06);
+}
+
+.dark .pastel-card-hover:hover {
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.55), 0 4px 12px -2px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes loginFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes stickerFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--sticker-tilt, -3deg));
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) rotate(calc(var(--sticker-tilt, -3deg) + 2deg));
+  }
+}
+
+@keyframes stickerSway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--sticker-tilt, 4deg));
+  }
+  50% {
+    transform: translate3d(0, -5px, 0) rotate(calc(var(--sticker-tilt, 4deg) - 2.5deg));
+  }
+}
+
+@keyframes stickerPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.login-fade-up {
+  animation: loginFadeUp 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.login-fade-up-delay {
+  animation: loginFadeUp 440ms cubic-bezier(0.16, 1, 0.3, 1) 70ms both;
+}
+
+.sticker-float {
+  animation: stickerFloat 4.2s ease-in-out infinite;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), filter 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  filter: drop-shadow(0 6px 10px rgba(57, 52, 68, 0.14));
+}
+
+.sticker-sway {
+  animation: stickerSway 4.8s ease-in-out infinite;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), filter 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  filter: drop-shadow(0 6px 10px rgba(57, 52, 68, 0.14));
+}
+
+.sticker-float:hover,
+.sticker-sway:hover,
+.sticker-active {
+  animation-play-state: paused;
+  transform: translate3d(0, -4px, 0) scale(1.09) rotate(0deg);
+  filter: drop-shadow(0 12px 18px rgba(57, 52, 68, 0.2));
+}
+
+.dark .sticker-float,
+.dark .sticker-sway {
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+}
+
+.sticker-caption-pop {
+  animation: stickerPopIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes pageEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes popoverEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes bellChime {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(14deg);
+  }
+  40% {
+    transform: rotate(-12deg);
+  }
+  60% {
+    transform: rotate(8deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+}
+
+.page-enter {
+  animation: pageEnter 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.popover-enter {
+  animation: popoverEnter 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.group:hover .bell-chime {
+  animation: bellChime 520ms cubic-bezier(0.16, 1, 0.3, 1);
+  transform-origin: top center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pastel-card-hover,
+  .pastel-card-hover:hover,
+  .login-fade-up,
+  .login-fade-up-delay,
+  .sticker-float,
+  .sticker-sway,
+  .sticker-caption-pop,
+  .page-enter,
+  .popover-enter,
+  .group:hover .bell-chime {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}
+
+.leaflet-container {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px !important;
+  box-shadow: 0 12px 28px -10px rgba(57, 52, 68, 0.25) !important;
+}
+
+

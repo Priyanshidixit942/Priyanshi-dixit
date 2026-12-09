@@ -1,0 +1,20 @@
+[
+  { "state": "Nagaland", "district": "Chumoukedima", "city": "Chumoukedima", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Dimapur", "city": "Dimapur", "type": "Municipal Council" },
+  { "state": "Nagaland", "district": "Kiphire", "city": "Kiphire", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Kohima", "city": "Kohima", "type": "Municipal Council" },
+  { "state": "Nagaland", "district": "Longleng", "city": "Longleng", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Mokokchung", "city": "Mokokchung", "type": "Municipal Council" },
+  { "state": "Nagaland", "district": "Mon", "city": "Mon", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Niuland", "city": "Niuland", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Noklak", "city": "Noklak", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Peren", "city": "Peren", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Peren", "city": "Jalukie", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Phek", "city": "Phek", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Shamator", "city": "Shamator", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Tseminyu", "city": "Tseminyu", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Tuensang", "city": "Tuensang", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Wokha", "city": "Wokha", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Zunheboto", "city": "Zunheboto", "type": "Town Council" },
+  { "state": "Nagaland", "district": "Zunheboto", "city": "Lumami", "type": "Town" }
+]
